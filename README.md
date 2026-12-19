@@ -1,7 +1,9 @@
  <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F9E4E9,45:F2C5D2,100:E8A8BA&height=175&section=header&text=Hayam%20Moutaoukil&fontSize=47&fontColor=84364F&fontAlignY=43&desc=୨୧%20A%20CURIOUS%20MIND%20%E2%99%A1%20A%20WORLD%20OF%20IDEAS%20୨୧&descSize=12&descColor=984B64&descAlignY=69" width="100%" alt="Hayam Moutaoukil" />
+
 *little discoveries, big dreams & everything in between.*
+
 
 <a href="https://github.com/motaohayam">GitHub</a> &nbsp; ♡ &nbsp; <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a> &nbsp; ♡ &nbsp; <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
 
