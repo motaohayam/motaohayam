@@ -14,13 +14,13 @@
 <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a> ·
 <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
 
-</div>
-
 \<img src="[https://img.shields.io/badge/MOROCCO-ORIGIN-9F344B?style=flat-square](https://img.shields.io/badge/MOROCCO-ORIGIN-9F344B?style=flat-square)" alt="Morocco origin" />
 \<img src="[https://img.shields.io/badge/SHANGHAI-CURRENTLY-9F344B?style=flat-square](https://img.shields.io/badge/SHANGHAI-CURRENTLY-9F344B?style=flat-square)" alt="Currently in Shanghai" />
 \<img src="[https://img.shields.io/badge/FUDAN-UNIVERSITY-C77D91?style=flat-square](https://img.shields.io/badge/FUDAN-UNIVERSITY-C77D91?style=flat-square)" alt="Fudan University" />
 
 \</div>
+
+</div>
 
 \<br/>
 
