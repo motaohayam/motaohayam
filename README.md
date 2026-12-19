@@ -22,13 +22,11 @@ I'm a Master's student in **Computer Science and Artificial Intelligence at Fuda
 I'm particularly fascinated by intelligent systems and how machines learn, interpret information, and understand the world. I believe curiosity is one of the best reasons to start something, even when you don't know where it will take you.
 
 <div align="center">
-<img src="https://img.shields.io/badge/LEARNING-FFE5EC?style=flat-square&labelColor=FFE5EC&color=FFE5EC" />
-<img src="https://img.shields.io/badge/EXPERIMENTING-F5C6D5?style=flat-square&labelColor=F5C6D5&color=F5C6D5" />
-<img src="https://img.shields.io/badge/RESEARCHING-E9A9BD?style=flat-square&labelColor=E9A9BD&color=E9A9BD" />
-<img src="https://img.shields.io/badge/CREATING-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" />
+
+<img src="https://img.shields.io/badge/learning a little, dreaming a lot, and figuring things out along the way-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" />
 </div>
 
-<sub>✿ &nbsp; learning a little, dreaming a lot, and figuring things out along the way.</sub>
+<sub>✿ &nbsp; .</sub>
 
 ---
 
