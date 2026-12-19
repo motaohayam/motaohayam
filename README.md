@@ -1,7 +1,6 @@
  <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F9E4E9,45:F2C5D2,100:E8A8BA&height=175&section=header&text=Hayam%20Moutaoukil&fontSize=47&fontColor=84364F&fontAlignY=43&desc=୨୧%20A%20CURIOUS%20MIND%20%E2%99%A1%20A%20WORLD%20OF%20IDEAS%20୨୧&descSize=12&descColor=984B64&descAlignY=69" width="100%" alt="Hayam Moutaoukil" />
-
 *little discoveries, big dreams & everything in between.*
 
 <a href="https://github.com/motaohayam">GitHub</a> &nbsp; ♡ &nbsp; <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a> &nbsp; ♡ &nbsp; <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
@@ -86,11 +85,10 @@ I'm investigating how Large Language Models and Vision-Language Models can contr
 A computer vision project exploring CNN fine-tuning on the Oxford 102 Flowers dataset, with hyperparameter tuning, ablation studies, and attention mechanisms.
 
 **Experiments:** ResNet-34 · Squeeze-and-Excitation (SE) Attention
-<div align="center">
 
 <a href="https://github.com/motaohayam/flower-recognition">✿ Explore the repository ↗</a>
 
-</div>
+
 ✿ ───────────── ♡ ───────────── ✿
 
 **02 — FinER**
