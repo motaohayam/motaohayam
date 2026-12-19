@@ -213,29 +213,7 @@ A computer vision project using the **Oxford 102 Flowers dataset**, exploring CN
 <br>
 
 <div align="center">
-
-<sub>THE EXPERIMENT RESULTS</sub>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/RESNET--34-9C405D?style=flat&labelColor=9C405D&color=9C405D" alt="ResNet-34" />
-
-# 92.08%
-
-<sub>TEST ACCURACY</sub>
-
-<br>
-
-✧ ───────── ♡ ───────── ✧
-
-<br>
-
-<img src="https://img.shields.io/badge/SE%20ATTENTION-BB647F?style=flat&labelColor=BB647F&color=BB647F" alt="SE Attention" />
-
-# 94.80%
-
-<sub>VALIDATION ACCURACY</sub>
-
+  
 <br><br>
 
 <a href="https://github.com/motaohayam/flower-recognition">✿ take a look at the repository ↗</a>
