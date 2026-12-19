@@ -35,11 +35,7 @@ I'm particularly fascinated by intelligent systems and how machines learn, inter
 
 *Different questions, connected by curiosity.*
 
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-9C405D?style=flat-square&labelColor=9C405D&color=9C405D" /> &nbsp; <img src="https://img.shields.io/badge/DEEP%20LEARNING-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" />
-
-<img src="https://img.shields.io/badge/MULTIMODAL%20AI-C77D94?style=flat-square&labelColor=C77D94&color=C77D94" /> &nbsp; <img src="https://img.shields.io/badge/COMPUTER%20VISION-D28BA0?style=flat-square&labelColor=D28BA0&color=D28BA0" />
-
-<img src="https://img.shields.io/badge/AI%20RESEARCH-AD526F?style=flat-square&labelColor=AD526F&color=AD526F" /> &nbsp; <img src="https://img.shields.io/badge/HUMAN%20POSE%20ESTIMATION-9C405D?style=flat-square&labelColor=9C405D&color=9C405D" />
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-9C405D?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; <img src="https://img.shields.io/badge/DEEP%20LEARNING-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; <img src="https://img.shields.io/badge/MULTIMODAL%20AI-C77D94?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; <img src="https://img.shields.io/badge/COMPUTER%20VISION-BB647F?style=flat-square&labelColor=BB647F&color=BB647F"/>
 
 **♡ Current research exploration — Human Pose Estimation**
 
