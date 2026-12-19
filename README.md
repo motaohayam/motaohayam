@@ -83,9 +83,8 @@ A computer vision project exploring CNN fine-tuning on the Oxford 102 Flowers da
 
 <a href="https://github.com/motaohayam/flower-recognition">✿ Explore the repository ↗</a>
 
-margin-top: 15px; 
-<div align="center">✿ ───────────── ♡ ───────────── ✿</div>
-margin-bottom: 15px; 
+<div align="center" margin-top: 15px; margin-bottom: 15px; >✿ ───────────── ♡ ───────────── ✿</div>
+
 
 **02 — FinER**
 
