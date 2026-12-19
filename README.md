@@ -86,7 +86,11 @@ I'm investigating how Large Language Models and Vision-Language Models can contr
 A computer vision project exploring CNN fine-tuning on the Oxford 102 Flowers dataset, with hyperparameter tuning, ablation studies, and attention mechanisms.
 
 **Experiments:** ResNet-34 · Squeeze-and-Excitation (SE) Attention
+<div align="center">
 
+<a href="https://github.com/motaohayam/flower-recognition">✿ Explore the repository ↗</a>
+
+</div>
 ✿ ───────────── ♡ ───────────── ✿
 
 **02 — FinER**
