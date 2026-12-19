@@ -30,6 +30,8 @@ jobs:
       - name: Update project list
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: motaohayam
+          EXCLUDED_REPO: motaohayam/motaohayam
         run: python scripts/update_projects.py
 
       - name: Commit changes
