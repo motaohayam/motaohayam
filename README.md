@@ -32,17 +32,37 @@ I enjoy understanding how things work, experimenting with ideas, and turning wha
 - 🌱 Learning something new, one experiment at a time
 
 ### Things I work with
+<p align="center"><i>An evolving collection of tools, technologies, and experiments.</i></p>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-B83250?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-B83250?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Scikit--learn-B83250?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/SQL-B83250?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-B83250?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-B83250?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+**01 — ARTIFICIAL INTELLIGENCE**
+
+![Python](https://img.shields.io/badge/Python-9F344B?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-9F344B?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-9F344B?style=flat-square&logo=opencv&logoColor=white)
+
+**02 — DATA & EXPERIMENTATION**
+
+![NumPy](https://img.shields.io/badge/NumPy-C77D91?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-C77D91?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square&logo=plotly&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-C77D91?style=flat-square&logo=jupyter&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-C77D91?style=flat-square&logo=kaggle&logoColor=white)
+
+**03 — DEVELOPMENT & TOOLS**
+
+![Git](https://img.shields.io/badge/Git-B83250?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-B83250?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-B83250?style=flat-square&logo=linux&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-B83250?style=flat-square&logo=mysql&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-B83250?style=flat-square&logo=latex&logoColor=white)
+
+<p align="center">
+  <sub>Currently strengthening my foundations in machine learning and deep learning, with an emphasis on designing, reproducing, and evaluating research experiments.</sub>
 </p>
 
-My current focus is on building a stronger foundation in machine learning and deep learning, while learning how to design, reproduce, and evaluate research experiments.
+---
 
 ### Selected work
 
