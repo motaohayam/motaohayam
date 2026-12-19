@@ -1,130 +1,151 @@
-<div align="center">
+<!-- ─────────────────────────────────────────────────────────────
+     HAYAM MOUTAOUKIL · profile readme
+     editorial journal edition · light & dark aware
+     ───────────────────────────────────────────────────────────── -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF4F5&height=145&section=header&text=Hayam%20Moutaoukil&fontSize=42&fontColor=9F344B&fontAlignY=48&desc=Curious%20Mind%20%7C%20Building%20with%20AI&descSize=13&descColor=B56C7C&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=1A1114&height=170&section=header&text=Hayam%20Moutaoukil&fontSize=44&fontColor=E8B4C0&fontAlignY=42&desc=a%20quiet%20notebook%20of%20things%20i%20build%20and%20wonder%20about&descSize=13&descColor=A86A7A&descAlignY=68">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FFF6F4&height=170&section=header&text=Hayam%20Moutaoukil&fontSize=44&fontColor=7A2338&fontAlignY=42&desc=a%20quiet%20notebook%20of%20things%20i%20build%20and%20wonder%20about&descSize=13&descColor=B0707F&descAlignY=68" width="100%" alt="Hayam Moutaoukil">
+</picture>
 
-<br/>
-
-*a little corner of the internet where I keep what I learn, build, and explore.*
-
-<br/>
-
-<a href="https://github.com/motaohayam">GitHub</a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="mailto:hayam.moutaoukil@qq.com">Email</a>
-
-</div>
-
----
-
-### A little about me
-
-I'm **Hayam Moutaoukil**, a Computer Science and AI master's student at **Fudan University** in Shanghai.
-
-Originally from Morocco, currently exploring the intersection of intelligent systems, research, and practical applications.
-
-I enjoy understanding how things work, experimenting with ideas, and turning what I learn into something tangible.
-
-- 🎓 Master's student inAI at Fudan University
-- 🧠 Interested in Machine Learning, Deep Learning, and Multimodal AI
-- 🔬 Currently exploring human pose estimation and the use of language models in computer vision
-- 🌱 Learning something new, one experiment at a time
-
-### Things I work with
-<p align="center"><i>An evolving collection of tools, technologies, and experiments.</i></p>
-
-**01 — ARTIFICIAL INTELLIGENCE**
-
-![Python](https://img.shields.io/badge/Python-9F344B?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-9F344B?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-9F344B?style=flat-square&logo=opencv&logoColor=white)
-
-**02 — DATA & EXPERIMENTATION**
-
-![NumPy](https://img.shields.io/badge/NumPy-C77D91?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-C77D91?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-C77D91?style=flat-square&logo=jupyter&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-C77D91?style=flat-square&logo=kaggle&logoColor=white)
-
-**03 — DEVELOPMENT & TOOLS**
-
-![Git](https://img.shields.io/badge/Git-B83250?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-B83250?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-B83250?style=flat-square&logo=linux&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-B83250?style=flat-square&logo=mysql&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-B83250?style=flat-square&logo=latex&logoColor=white)
-
-<p align="center">
-  <sub>Currently strengthening my foundations in machine learning and deep learning, with an emphasis on designing, reproducing, and evaluating research experiments.</sub>
+<p align="right">
+  <sub><i>vol. 01 &nbsp;·&nbsp; shanghai, cn &nbsp;·&nbsp; est. morocco</i></sub>
 </p>
-
----
-
-### Selected work
-
-A few projects and collaborations worth sharing.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-<h4>🌸 Flower Recognition</h4>
+### <sub>00</sub> &nbsp;—&nbsp; the person behind the commits
 
-<sub>Computer Vision · Deep Learning</sub>
+I'm **Hayam** — a Computer Science & AI master's student at **Fudan University**, originally from Morocco and currently writing this from Shanghai.
 
-Fine-tuning CNN architectures for the Oxford 102 Flowers dataset, with experiments in hyperparameter tuning, ablation studies, and attention mechanisms.
-
-<sub><b>Experiments:</b> ResNet-34 · SE Attention</sub>
-
-<sub><b>Reported results:</b> 92.08% test accuracy with ResNet-34; 94.80% validation accuracy with SE attention.</sub>
-
-<a href="https://github.com/motaohayam/flower-recognition">view repository ↗</a>
+I like the part of research that happens *before* the result: the reading, the small experiments, the things that don't work, the slow accumulation of understanding. This page is where I keep some of that.
 
 </td>
-<td width="50%" valign="top">
+<td width="42%" valign="top">
 
-<h4>📊 FinER</h4>
+<sub>**currently**</sub>
 
-<sub>Financial AI · Benchmark Evaluation</sub>
-
-A Fudan FinTech course group project. I contributed to the design and refinement of Benchmark 1, FinChartRead, focusing on financial chart interpretation, evidence alignment, and calculation.
-
-<sub>Research-oriented benchmark design and evaluation.</sub>
-
-<a href="https://github.com/motaohayam/FinER">view repository ↗</a>
+- studying machine learning & deep learning
+- exploring human pose estimation
+- reading about language models in vision
+- learning something small, every day
 
 </td>
 </tr>
 </table>
 
-### Recent explorations
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF6F4&height=2&section=divider" width="100%" alt="">
+
+<br>
+
+### <sub>01</sub> &nbsp;—&nbsp; an evolving toolkit
+
+<p><sub><i>things i reach for, in no particular order of mastery.</i></sub></p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<sub>**intelligence**</sub><br>
+<sub>Python · PyTorch · TensorFlow<br>scikit-learn · OpenCV</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<sub>**experimentation**</sub><br>
+<sub>NumPy · Pandas · Matplotlib<br>Jupyter · Kaggle</sub>
+
+</td>
+<td width="34%" valign="top">
+
+<sub>**craft & tools**</sub><br>
+<sub>Git · GitHub · Linux<br>SQL · LaTeX</sub>
+
+</td>
+</tr>
+</table>
+
+<p><sub><i>still strengthening the foundations — designing, reproducing, and evaluating experiments carefully.</i></sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF6F4&height=2&section=divider" width="100%" alt="">
+
+<br>
+
+### <sub>02</sub> &nbsp;—&nbsp; selected work
+
+<p><sub><i>a few projects worth keeping on the shelf.</i></sub></p>
+
+<table>
+<tr>
+<td width="52%" valign="top">
+
+#### Flower Recognition
+<sub>computer vision · deep learning</sub>
+
+Fine-tuning CNN architectures on the Oxford 102 Flowers dataset — hyperparameter tuning, ablation studies, and a small detour into attention.
+
+<sub>**results** &nbsp;·&nbsp; 92.08% test accuracy (ResNet-34) &nbsp;·&nbsp; 94.80% val accuracy (SE attention)</sub>
+
+<a href="https://github.com/motaohayam/flower-recognition"><sub>view repository ↗</sub></a>
+
+</td>
+<td width="48%" valign="top">
+
+#### FinER
+<sub>financial ai · benchmark evaluation</sub>
+
+A Fudan FinTech group project. I contributed to the design and refinement of **Benchmark 1 — FinChartRead**, focused on financial chart interpretation, evidence alignment, and calculation.
+
+<sub>research-oriented benchmark design & evaluation.</sub>
+
+<a href="https://github.com/motaohayam/FinER"><sub>view repository ↗</sub></a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### <sub>03</sub> &nbsp;—&nbsp; recent explorations
 
 <!-- PROJECTS:START -->
-<!-- This section is maintained automatically by GitHub Actions. -->
-<p align="center"><i>New projects will find their way here.</i></p>
+<p><sub><i>new projects will find their way here.</i></sub></p>
 <!-- PROJECTS:END -->
 
-### Beyond the code
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF6F4&height=2&section=divider" width="100%" alt="">
 
-A few things that shape how I see the world:
+<br>
 
-- 🌍 Growing up in Morocco and studying in China has made me curious about cultures, languages, and different ways of thinking.
-- 🗣️ I speak English, Chinese, French and Arabic. 
-- 📚 I enjoy exploring the ideas and stories behind technology, not only the technology itself.
-- ✨ I believe good work comes from curiosity, consistency, and being willing to start before knowing everything.
+### <sub>04</sub> &nbsp;—&nbsp; beyond the code
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+<sub>**languages**</sub><br>
+<sub>English · Chinese · French · Arabic</sub>
 
-<sub>thanks for stopping by ♡</sub>
+</td>
+<td width="50%" valign="top">
 
-<br/>
+<sub>**places**</sub><br>
+<sub>Morocco → China</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF4F5&height=45&section=footer" width="100%" alt="" />
+</td>
+</tr>
+</table>
 
-</div>
+<sub>Growing up in Morocco and studying in China has made me curious about cultures, languages, and different ways of thinking. I enjoy the ideas and stories behind technology, not only the technology itself — and I believe good work comes from curiosity, consistency, and being willing to start before knowing everything.</sub>
+
+<br>
+
+<p align="center">
+  <sub><i>thanks for stopping by ♡</i></sub>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=1A1114&height=40&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FFF6F4&height=40&section=footer" width="100%" alt="">
+</picture>
