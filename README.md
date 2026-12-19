@@ -67,9 +67,6 @@ I'm investigating how Large Language Models and Vision-Language Models can contr
 ---
 
 
-<br><br>
-
-
 <sub>୨୧ 04 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
 
 ### Beyond the code ♡
