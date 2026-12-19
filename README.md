@@ -87,16 +87,6 @@ A computer vision project exploring CNN fine-tuning on the Oxford 102 Flowers da
 
 **Experiments:** ResNet-34 · Squeeze-and-Excitation (SE) Attention
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/RESNET--34-9C405D?style=flat-square&labelColor=9C405D&color=9C405D" /> &nbsp; **92.08%** <sub>test accuracy</sub>
-
-<img src="https://img.shields.io/badge/SE%20ATTENTION-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; **94.80%** <sub>validation accuracy</sub>
-
-<a href="https://github.com/motaohayam/flower-recognition">✿ Explore the repository ↗</a>
-
-</div>
-
 ✿ ───────────── ♡ ───────────── ✿
 
 **02 — FinER**
