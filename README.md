@@ -44,30 +44,7 @@ I'm investigating how Large Language Models and Vision-Language Models can contr
 
 ---
 
-<sub>୨୧ 03 / MY DIGITAL TOOLBOX</sub>
-
-### Things I work with
-
-*My growing collection of tools for turning ideas into experiments.*
-
-**01 — Artificial Intelligence**
-
-<img src="https://img.shields.io/badge/Python-9C405D?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-BB647F?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/scikit--learn-C77D94?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/TensorFlow-D28BA0?style=flat-square&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-AD526F?style=flat-square&logo=opencv&logoColor=white" />
-
-**02 — Data & Experimentation**
-
-<img src="https://img.shields.io/badge/NumPy-9C405D?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-BB647F?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Matplotlib-C77D94?style=flat-square&logo=plotly&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-D28BA0?style=flat-square&logo=jupyter&logoColor=white" /> <img src="https://img.shields.io/badge/Kaggle-AD526F?style=flat-square&logo=kaggle&logoColor=white" />
-
-**03 — Development & Tools**
-
-<img src="https://img.shields.io/badge/Git-9C405D?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-BB647F?style=flat-square&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-C77D94?style=flat-square&logo=linux&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-D28BA0?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/LaTeX-AD526F?style=flat-square&logo=latex&logoColor=white" />
-
-<sub>♡ Always learning, experimenting, and strengthening my foundations.</sub>
-
----
-
-
-<sub>୨୧ 04 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
+<sub>୨୧ 03 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
 
 ### Beyond the code ♡
 
