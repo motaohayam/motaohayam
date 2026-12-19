@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF4F5&height=145&section=header&text=hayam%20moutaoukil&fontSize=42&fontColor=9F344B&fontAlignY=48&desc=curious%20mind%20%7C%20building%20with%20AI&descSize=13&descColor=B56C7C&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF4F5&height=145&section=header&text=Hayam%20Moutaoukil&fontSize=42&fontColor=9F344B&fontAlignY=48&desc=Curious%20Mind%20%7C%20Building%20with%20AI&descSize=13&descColor=B56C7C&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
 
 <br/>
 
@@ -18,20 +18,20 @@
 
 ---
 
-### a little about me
+### A little about me
 
-I'm **Hayam**, a Computer Science and AI master's student at **Fudan University** in Shanghai.
+I'm **Hayam Moutaoukil**, a Computer Science and AI master's student at **Fudan University** in Shanghai.
 
 Originally from Morocco, currently exploring the intersection of intelligent systems, research, and practical applications.
 
 I enjoy understanding how things work, experimenting with ideas, and turning what I learn into something tangible.
 
-- 🎓 Master's student in Computer Science and AI at Fudan University
-- 🧠 Interested in machine learning, deep learning, multimodal AI, and medical AI
+- 🎓 Master's student inAI at Fudan University
+- 🧠 Interested in Machine Learning, Deep Learning, and Multimodal AI
 - 🔬 Currently exploring human pose estimation and the use of language models in computer vision
 - 🌱 Learning something new, one experiment at a time
 
-### things I work with
+### Things I work with
 
 <p>
   <img src="https://img.shields.io/badge/Python-B83250?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -44,7 +44,7 @@ I enjoy understanding how things work, experimenting with ideas, and turning wha
 
 My current focus is on building a stronger foundation in machine learning and deep learning, while learning how to design, reproduce, and evaluate research experiments.
 
-### selected work
+### Selected work
 
 A few projects and collaborations worth sharing.
 
@@ -93,6 +93,7 @@ A Fudan FinTech course group project. I contributed to the design and refinement
 A few things that shape how I see the world:
 
 - 🌍 Growing up in Morocco and studying in China has made me curious about cultures, languages, and different ways of thinking.
+- 🗣️ I speak English, Chinese, French and Arabic. 
 - 📚 I enjoy exploring the ideas and stories behind technology, not only the technology itself.
 - ✨ I believe good work comes from curiosity, consistency, and being willing to start before knowing everything.
 
