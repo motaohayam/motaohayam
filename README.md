@@ -23,10 +23,9 @@ I'm particularly fascinated by intelligent systems and how machines learn, inter
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/learning a little, dreaming a lot, and figuring things out along the way-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" />
+<img src="https://img.shields.io/badge/✿ Learning a little, dreaming a lot, and figuring things out along the way.-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" />
 </div>
 
-<sub>✿ &nbsp; .</sub>
 
 ---
 
