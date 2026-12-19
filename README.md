@@ -1,37 +1,45 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=FCECEF&height=185&section=header&text=Hayam%20Moutaoukil&fontSize=48&fontColor=982E48&fontAlignY=48&desc=NOTES%20FROM%20A%20CURIOUS%20MIND&descSize=11&descColor=B56C7C&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=soft&color=241A20&height=190&section=header&text=Hayam%20Moutaoukil&fontSize=48&fontColor=F5C7D3&fontAlignY=45&desc=NOTES%20FROM%20A%20CURIOUS%20MIND&descSize=12&descColor=D99BAD&descAlignY=72](https://capsule-render.vercel.app/api?type=soft\&color=241A20\&height=190\&section=header\&text=Hayam%20Moutaoukil\&fontSize=48\&fontColor=F5C7D3\&fontAlignY=45\&desc=NOTES%20FROM%20A%20CURIOUS%20MIND\&descSize=12\&descColor=D99BAD\&descAlignY=72)">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=soft&color=FCECEF&height=190&section=header&text=Hayam%20Moutaoukil&fontSize=48&fontColor=982E48&fontAlignY=45&desc=NOTES%20FROM%20A%20CURIOUS%20MIND&descSize=12&descColor=B56C7C&descAlignY=72](https://capsule-render.vercel.app/api?type=soft\&color=FCECEF\&height=190\&section=header\&text=Hayam%20Moutaoukil\&fontSize=48\&fontColor=982E48\&fontAlignY=45\&desc=NOTES%20FROM%20A%20CURIOUS%20MIND\&descSize=12\&descColor=B56C7C\&descAlignY=72)" width="100%" alt="Hayam Moutaoukil">
+\</picture>
 
-<sub>COMPUTER SCIENCE / ARTIFICIAL INTELLIGENCE / RESEARCH</sub>
+\<br>
 
-<br/>
+\<sub>COMPUTER SCIENCE　·　ARTIFICIAL INTELLIGENCE　·　RESEARCH\</sub>
+
+\<br>\<br>
 
 *learning things, connecting ideas, and seeing where curiosity leads.*
 
-<br/>
+\<br>
 
-<a href="https://github.com/motaohayam">GitHub</a> ·
-<a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a> ·
-<a href="mailto:hayam.moutaoukil@qq.com">Email</a>
+\<a href="[https://github.com/motaohayam](https://github.com/motaohayam)">GitHub\</a>　✳　
+\<a href="[https://www.linkedin.com/in/hayam-moutaoukil/](https://www.linkedin.com/in/hayam-moutaoukil/)">LinkedIn\</a>　✳　
+\<a href="mailto\:hayam.moutaoukil\@qq.com">Email\</a>
 
-\<img src="[https://img.shields.io/badge/MOROCCO-ORIGIN-9F344B?style=flat-square](https://img.shields.io/badge/MOROCCO-ORIGIN-9F344B?style=flat-square)" alt="Morocco origin" />
-\<img src="[https://img.shields.io/badge/SHANGHAI-CURRENTLY-9F344B?style=flat-square](https://img.shields.io/badge/SHANGHAI-CURRENTLY-9F344B?style=flat-square)" alt="Currently in Shanghai" />
-\<img src="[https://img.shields.io/badge/FUDAN-UNIVERSITY-C77D91?style=flat-square](https://img.shields.io/badge/FUDAN-UNIVERSITY-C77D91?style=flat-square)" alt="Fudan University" />
+\<br>\<br>
+
+\<img src="[https://img.shields.io/badge/ORIGIN-MOROCCO-9F344B?style=flat-square](https://img.shields.io/badge/ORIGIN-MOROCCO-9F344B?style=flat-square)" alt="Morocco">
+\<img src="[https://img.shields.io/badge/BASED](https://img.shields.io/badge/BASED) IN-SHANGHAI-9F344B?style=flat-square" alt="Shanghai">
+\<img src="[https://img.shields.io/badge/UNIVERSITY-FUDAN-C77D91?style=flat-square](https://img.shields.io/badge/UNIVERSITY-FUDAN-C77D91?style=flat-square)" alt="Fudan University">
 
 \</div>
 
-</div>
+\<br>
 
-\<br/>
+\<table>
+\<tr>
+\<td width="100%">
 
-\<details open>
-\<summary>\<b>✳ \&nbsp; A LITTLE ABOUT ME\</b>\</summary>
+\<sub>✳　01 / THE PERSON BEHIND THE CODE\</sub>
 
-\<br/>
+### A little about me
 
 I'm **Hayam Moutaoukil**, a Computer Science and AI master's student at **Fudan University** in Shanghai.
 
-Originally from Morocco, currently exploring the intersection of intelligent systems, research, and practical applications.
+Originally from Morocco, I'm exploring the intersection of intelligent systems, research, and practical applications.
 
 I enjoy understanding how things work, experimenting with ideas, and turning what I learn into something tangible.
 
@@ -42,57 +50,73 @@ I enjoy understanding how things work, experimenting with ideas, and turning wha
 | 🔬 | Currently exploring human pose estimation and the use of language models in computer vision |
 | 🌱 | Learning something new, one experiment at a time                                            |
 
-\</details>
+\</td>
+\</tr>
+\</table>
 
-\<br/>
+\<br>
 
 \<div align="center">
 
-### — THINGS I WORK WITH —
+\<sub>✳　02 / MY TOOLKIT\</sub>
 
-\<sub>a growing collection of tools and technologies\</sub>
+### Things I work with
+
+*An evolving collection of tools, technologies, and experiments.*
 
 \</div>
 
-**01 / AI & MACHINE LEARNING**
+\<table>
+\<tr>
+\<td width="33%" valign="top">
 
-\<p>
-\<img src="[https://img.shields.io/badge/Python-9F344B?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-9F344B?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/PyTorch-9F344B?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-9F344B?style=flat-square\&logo=pytorch\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square\&logo=scikitlearn\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square\&logo=tensorflow\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/OpenCV-9F344B?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-9F344B?style=flat-square\&logo=opencv\&logoColor=white)" />
+**01 — INTELLIGENCE**
+
+\<img src="[https://img.shields.io/badge/Python-9F344B?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-9F344B?style=flat-square\&logo=python\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/PyTorch-9F344B?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-9F344B?style=flat-square\&logo=pytorch\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square\&logo=scikitlearn\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square\&logo=tensorflow\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/OpenCV-9F344B?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-9F344B?style=flat-square\&logo=opencv\&logoColor=white)">
+
+\</td>
+\<td width="33%" valign="top">
+
+**02 — DATA & RESEARCH**
+
+\<img src="[https://img.shields.io/badge/NumPy-C77D91?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-C77D91?style=flat-square\&logo=numpy\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Pandas-C77D91?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-C77D91?style=flat-square\&logo=pandas\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square\&logo=plotly\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Jupyter-C77D91?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-C77D91?style=flat-square\&logo=jupyter\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Kaggle-C77D91?style=flat-square&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-C77D91?style=flat-square\&logo=kaggle\&logoColor=white)">
+
+\</td>
+\<td width="33%" valign="top">
+
+**03 — DEVELOPMENT**
+
+\<img src="[https://img.shields.io/badge/Git-B83250?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-B83250?style=flat-square\&logo=git\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/GitHub-B83250?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-B83250?style=flat-square\&logo=github\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/Linux-B83250?style=flat-square&logo=linux&logoColor=white](https://img.shields.io/badge/Linux-B83250?style=flat-square\&logo=linux\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/SQL-B83250?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-B83250?style=flat-square\&logo=mysql\&logoColor=white)">
+\<img src="[https://img.shields.io/badge/LaTeX-B83250?style=flat-square&logo=latex&logoColor=white](https://img.shields.io/badge/LaTeX-B83250?style=flat-square\&logo=latex\&logoColor=white)">
+
+\</td>
+\</tr>
+\</table>
+
+\<p align="center">
+\<sub>Currently strengthening my foundations in machine learning and deep learning, with an emphasis on designing, reproducing, and evaluating research experiments.\</sub>
 \</p>
 
-**02 / DATA & EXPERIMENTATION**
-
-\<p>
-\<img src="[https://img.shields.io/badge/NumPy-C77D91?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-C77D91?style=flat-square\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Pandas-C77D91?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-C77D91?style=flat-square\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square\&logo=plotly\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Jupyter-C77D91?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-C77D91?style=flat-square\&logo=jupyter\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Kaggle-C77D91?style=flat-square&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-C77D91?style=flat-square\&logo=kaggle\&logoColor=white)" />
-\</p>
-
-**03 / DEVELOPMENT & TOOLS**
-
-\<p>
-\<img src="[https://img.shields.io/badge/Git-B83250?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-B83250?style=flat-square\&logo=git\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/GitHub-B83250?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-B83250?style=flat-square\&logo=github\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Linux-B83250?style=flat-square&logo=linux&logoColor=white](https://img.shields.io/badge/Linux-B83250?style=flat-square\&logo=linux\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SQL-B83250?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-B83250?style=flat-square\&logo=mysql\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/LaTeX-B83250?style=flat-square&logo=latex&logoColor=white](https://img.shields.io/badge/LaTeX-B83250?style=flat-square\&logo=latex\&logoColor=white)" />
-\</p>
-
-\<sub>Currently building a stronger foundation in machine learning and deep learning, with an emphasis on designing, reproducing, and evaluating research experiments.\</sub>
-
-\<br/>
+\<br>
 
 \<div align="center">
 
-### — SELECTED WORK —
+\<sub>✳　03 / SELECTED WORK\</sub>
 
-\<sub>some things I've spent time thinking about and building\</sub>
+### A few things I've been building
+
+*Experiments, ideas, and projects along the way.*
 
 \</div>
 
@@ -101,60 +125,73 @@ I enjoy understanding how things work, experimenting with ideas, and turning wha
 \<td width="50%" valign="top">
 
 \<div align="center">
-\<img src="[https://img.shields.io/badge/01-9F344B?style=flat-square](https://img.shields.io/badge/01-9F344B?style=flat-square)" />
+
+\<img src="[https://img.shields.io/badge/PROJECT_01-9F344B?style=flat-square](https://img.shields.io/badge/PROJECT_01-9F344B?style=flat-square)">
+
+### 🌸 Flower Recognition
+
+\<sub>COMPUTER VISION · DEEP LEARNING\</sub>
+
 \</div>
 
-\<h3 align="center">🌸 Flower Recognition\</h3>
-
-\<p align="center">\<sub>COMPUTER VISION · DEEP LEARNING\</sub>\</p>
-
-Fine-tuning CNN architectures for the Oxford 102 Flowers dataset, with experiments in hyperparameter tuning, ablation studies, and attention mechanisms.
+Fine-tuning CNN architectures for the **Oxford 102 Flowers** dataset, with experiments in hyperparameter tuning, ablation studies, and attention mechanisms.
 
 **Experiments**
 
-`ResNet-34`   `SE Attention`
+`ResNet-34`　`SE Attention`
 
-**Reported results**
+**Results**
 
-- 92.08% test accuracy — ResNet-34
-- 94.80% validation accuracy — SE attention
-
-\<p align="center">
-\<a href="[https://github.com/motaohayam/flower-recognition](https://github.com/motaohayam/flower-recognition)">↗ explore the repository\</a>
-\</p>
-
-\</td>
-\<td width="50%" valign="top">
+| Metric                    |   Accuracy |
+| :------------------------ | ---------: |
+| ResNet-34 · Test          | **92.08%** |
+| SE Attention · Validation | **94.80%** |
 
 \<div align="center">
-\<img src="[https://img.shields.io/badge/02-C77D91?style=flat-square](https://img.shields.io/badge/02-C77D91?style=flat-square)" />
+
+\<a href="[https://github.com/motaohayam/flower-recognition](https://github.com/motaohayam/flower-recognition)">↗ View repository\</a>
+
 \</div>
 
-\<h3 align="center">📊 FinER\</h3>
+\</td> \<td width="50%" valign="top">
 
-\<p align="center">\<sub>FINANCIAL AI · BENCHMARK EVALUATION\</sub>\</p>
+\<div align="center">
 
-A Fudan FinTech course group project. I contributed to the design and refinement of Benchmark 1, FinChartRead, focusing on financial chart interpretation, evidence alignment, and calculation.
+\<img src="[https://img.shields.io/badge/PROJECT_02-C77D91?style=flat-square](https://img.shields.io/badge/PROJECT_02-C77D91?style=flat-square)">
 
-**Focus**
+### 📊 FinER
 
-Financial chart understanding, benchmark design, and evaluation.
+\<sub>FINANCIAL AI · BENCHMARK EVALUATION\</sub>
 
-\<p align="center">
-\<a href="[https://github.com/motaohayam/FinER](https://github.com/motaohayam/FinER)">↗ explore the repository\</a>
-\</p>
+\</div>
+
+A Fudan FinTech course group project. I contributed to the design and refinement of **Benchmark 1 — FinChartRead**, focusing on financial chart interpretation, evidence alignment, and calculation.
+
+**Areas of contribution**
+
+- Financial chart understanding
+- Benchmark design and refinement
+- Evidence alignment and calculation
+
+\<div align="center">
+
+\<a href="[https://github.com/motaohayam/FinER](https://github.com/motaohayam/FinER)">↗ View repository\</a>
+
+\</div>
 
 \</td>
 \</tr>
 \</table>
 
-\<br/>
+\<br>
 
 \<div align="center">
 
-### — RECENT EXPLORATIONS —
+\<sub>✳　04 / THE NOTEBOOK\</sub>
 
-\<sub>the latest things finding their way into my notebook\</sub>
+### Recent explorations
+
+*The latest things finding their way into my notebook.*
 
 \</div>
 
@@ -162,28 +199,48 @@ Financial chart understanding, benchmark design, and evaluation.
 
 \<!-- This section is maintained automatically by GitHub Actions. -->
 
-\<p align="center">\<i>New projects will find their way here.\</i>\</p> \<!-- PROJECTS\:END -->
+\<p align="center">\<i>New projects will find their way here.\</i>\</p>
 
-\<br/>
+\<!-- PROJECTS\:END -->
+
+\<br>
 
 \<div align="center">
 
-### — BEYOND THE CODE —
+\<sub>✳　05 / BEYOND THE CODE\</sub>
+
+### A little more than technology
 
 \</div>
 
-A few things that shape how I see the world:
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-- 🌍 Growing up in Morocco and studying in China has made me curious about cultures, languages, and different ways of thinking.
-- 🗣️ I speak English, Chinese, French and Arabic.
-- 📚 I enjoy exploring the ideas and stories behind technology, not only the technology itself.
-- ✨ I believe good work comes from curiosity, consistency, and being willing to start before knowing everything.
+🌍 **Between cultures**
 
-\<br/>
+Growing up in Morocco and studying in China has made me curious about cultures, languages, and different ways of thinking.
+
+🗣️ **Languages**
+
+Arabic · French · English · Chinese
+
+\</td> \<td width="50%" valign="top">
+
+📚 **Curiosity beyond code**
+
+I enjoy exploring the ideas and stories behind technology, not only the technology itself.
+
+✨ **A small belief**
+
+Good work comes from curiosity, consistency, and being willing to start before knowing everything.
+
+\</td> \</tr> \</table>
+
+\<br>
 
 \<div align="center">
 
 *thank you for stopping by ♡*
 
 \</div>
-
