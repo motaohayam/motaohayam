@@ -1,130 +1,272 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF4F5&height=145&section=header&text=Hayam%20Moutaoukil&fontSize=42&fontColor=9F344B&fontAlignY=48&desc=Curious%20Mind%20%7C%20Building%20with%20AI&descSize=13&descColor=B56C7C&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=542B3A&height=180&section=header&text=Hayam%20Moutaoukil&fontSize=48&fontColor=FFF4ED&fontAlignY=43&desc=COMPUTER%20SCIENCE%20%20%C2%B7%20%20ARTIFICIAL%20INTELLIGENCE%20%20%C2%B7%20%20RESEARCH&descSize=11&descColor=E7BFC5&descAlignY=70" width="100%" alt="Hayam Moutaoukil — Computer Science, Artificial Intelligence and Research" />
 
-<br/>
+<br>
 
-*a little corner of the internet where I keep what I learn, build, and explore.*
+*An evolving collection of ideas, experiments, and things worth exploring.*
 
-<br/>
+<br>
+
+`SHANGHAI, CHINA` &nbsp; · &nbsp; `ORIGINALLY FROM MOROCCO`
 
 <a href="https://github.com/motaohayam">GitHub</a>
-&nbsp;·&nbsp;
+&nbsp; / &nbsp;
 <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a>
-&nbsp;·&nbsp;
+&nbsp; / &nbsp;
 <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
 
 </div>
 
 ---
 
-### A little about me
-
-I'm **Hayam Moutaoukil**, a Computer Science and AI master's student at **Fudan University** in Shanghai.
-
-Originally from Morocco, currently exploring the intersection of intelligent systems, research, and practical applications.
-
-I enjoy understanding how things work, experimenting with ideas, and turning what I learn into something tangible.
-
-- 🎓 Master's student inAI at Fudan University
-- 🧠 Interested in Machine Learning, Deep Learning, and Multimodal AI
-- 🔬 Currently exploring human pose estimation and the use of language models in computer vision
-- 🌱 Learning something new, one experiment at a time
-
-### Things I work with
-<p align="center"><i>An evolving collection of tools, technologies, and experiments.</i></p>
-
-**01 — ARTIFICIAL INTELLIGENCE**
-
-![Python](https://img.shields.io/badge/Python-9F344B?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-9F344B?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-9F344B?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-9F344B?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-9F344B?style=flat-square&logo=opencv&logoColor=white)
-
-**02 — DATA & EXPERIMENTATION**
-
-![NumPy](https://img.shields.io/badge/NumPy-C77D91?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-C77D91?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-C77D91?style=flat-square&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-C77D91?style=flat-square&logo=jupyter&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-C77D91?style=flat-square&logo=kaggle&logoColor=white)
-
-**03 — DEVELOPMENT & TOOLS**
-
-![Git](https://img.shields.io/badge/Git-B83250?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-B83250?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-B83250?style=flat-square&logo=linux&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-B83250?style=flat-square&logo=mysql&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-B83250?style=flat-square&logo=latex&logoColor=white)
-
-<p align="center">
-  <sub>Currently strengthening my foundations in machine learning and deep learning, with an emphasis on designing, reproducing, and evaluating research experiments.</sub>
-</p>
-
----
-
-### Selected work
-
-A few projects and collaborations worth sharing.
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="65%" valign="top">
 
-<h4>🌸 Flower Recognition</h4>
+### 01 &nbsp; / &nbsp; THE PERSON BEHIND THE CODE
 
-<sub>Computer Vision · Deep Learning</sub>
+I'm **Hayam Moutaoukil**, a Master's student in Computer Science and Artificial Intelligence at **Fudan University**, currently based in Shanghai, China.
 
-Fine-tuning CNN architectures for the Oxford 102 Flowers dataset, with experiments in hyperparameter tuning, ablation studies, and attention mechanisms.
+Originally from Morocco, I find myself drawn to the intersection of intelligent systems, research, and the many ways technology can help us understand the world.
 
-<sub><b>Experiments:</b> ResNet-34 · SE Attention</sub>
+I enjoy learning how things work, connecting seemingly unrelated ideas, and turning curiosity into practical experiments.
 
-<sub><b>Reported results:</b> 92.08% test accuracy with ResNet-34; 94.80% validation accuracy with SE attention.</sub>
-
-<a href="https://github.com/motaohayam/flower-recognition">view repository ↗</a>
+I believe that good work begins with curiosity, grows through consistency, and often starts before you know exactly what you're doing.
 
 </td>
-<td width="50%" valign="top">
+<td width="35%" valign="top">
 
-<h4>📊 FinER</h4>
+<p align="center">
+<br>
+✳
+<br><br>
+**CURRENTLY EXPLORING**
+<br><br>
+Human Pose Estimation
 
-<sub>Financial AI · Benchmark Evaluation</sub>
+Vision-Language Models
 
-A Fudan FinTech course group project. I contributed to the design and refinement of Benchmark 1, FinChartRead, focusing on financial chart interpretation, evidence alignment, and calculation.
+Large Language Models
 
-<sub>Research-oriented benchmark design and evaluation.</sub>
-
-<a href="https://github.com/motaohayam/FinER">view repository ↗</a>
+Computer Vision
+<br><br>
+<sub>Fudan University · Shanghai</sub>
+<br>
+<sub>2026 — present</sub>
+</p>
 
 </td>
 </tr>
 </table>
 
-### Recent explorations
+---
+
+### 02 &nbsp; / &nbsp; AREAS OF CURIOSITY
+
+Not everything I explore fits into a single category. These are the directions I keep returning to.
+
+| FIELD | WHAT INTERESTS ME |
+|:--|:--|
+| **Machine Learning** | Learning patterns, building predictive systems, and understanding algorithms. |
+| **Deep Learning** | Neural architectures, representation learning, and experimentation. |
+| **Multimodal AI** | Connecting different modalities and exploring how intelligent systems interpret information. |
+| **Computer Vision** | Visual understanding, image analysis, and human pose estimation. |
+| **AI Research** | Reproducing experiments, evaluating methods, and exploring practical applications. |
+
+<blockquote>
+  <sub>RESEARCH NOTE · 001</sub>
+
+  Currently exploring how Large Language Models and Vision-Language Models can contribute to Human Pose Estimation, including the relationship between visual representations, language, and structured human movement.
+</blockquote>
+
+---
+
+### 03 &nbsp; / &nbsp; THE TOOLKIT
+
+A working collection of languages, frameworks, and tools I use throughout my learning and experiments.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 — INTELLIGENCE & LEARNING**
+
+`Python` · `PyTorch`
+
+`scikit-learn` · `TensorFlow`
+
+`OpenCV`
+
+</td>
+<td width="50%" valign="top">
+
+**02 — DATA & EXPERIMENTATION**
+
+`NumPy` · `Pandas`
+
+`Matplotlib` · `Jupyter Notebook`
+
+`Kaggle`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 — DEVELOPMENT**
+
+`Git` · `GitHub`
+
+`Linux` · `SQL`
+
+</td>
+<td width="50%" valign="top">
+
+**04 — DOCUMENTATION**
+
+`LaTeX`
+
+</td>
+</tr>
+</table>
+
+<sub>Always learning, experimenting, and strengthening the foundations behind the tools I use.</sub>
+
+---
+
+### 04 &nbsp; / &nbsp; SELECTED WORK
+
+*Some things I've been building, investigating, and contributing to.*
+
+<br>
+
+<sub>01 &nbsp; · &nbsp; COMPUTER VISION / DEEP LEARNING</sub>
+
+## 🌸 &nbsp; Flower Recognition
+
+**Understanding flowers through computer vision.**
+
+A deep learning project using the [Oxford 102 Flowers dataset](https://www.robots.ox.ac.uk/~vgg/data/flowers/102/), exploring CNN fine-tuning, hyperparameter optimization, ablation studies, and attention mechanisms.
+
+**Experiments**
+
+- ResNet-34 fine-tuning.
+- Squeeze-and-Excitation (SE) Attention.
+- Hyperparameter tuning and ablation studies.
+
+<table>
+<tr>
+<td width="50%" align="center">
+<sub>RESNET-34</sub>
+<br>
+<strong>92.08%</strong>
+<br>
+<sub>Test accuracy</sub>
+</td>
+<td width="50%" align="center">
+<sub>SE ATTENTION</sub>
+<br>
+<strong>94.80%</strong>
+<br>
+<sub>Validation accuracy</sub>
+</td>
+</tr>
+</table>
+
+<a href="https://github.com/motaohayam/flower-recognition">Explore the repository ↗</a>
+
+---
+
+<sub>02 &nbsp; · &nbsp; FINANCIAL AI / BENCHMARK EVALUATION</sub>
+
+## FinER
+
+**Exploring the evaluation of financial intelligence.**
+
+A group project developed as part of a Fudan FinTech course.
+
+My contribution focused on the **design and refinement of Benchmark 1 — FinChartRead**, particularly:
+
+- Financial chart interpretation.
+- Evidence alignment.
+- Calculation.
+
+An opportunity to explore how financial information can be interpreted and evaluated through structured benchmarks.
+
+<a href="https://github.com/motaohayam/FinER">Explore the repository ↗</a>
+
+---
+
+### 05 &nbsp; / &nbsp; RECENT EXPLORATIONS
+
+*A living index of things I've been working on.*
 
 <!-- PROJECTS:START -->
 <!-- This section is maintained automatically by GitHub Actions. -->
 <p align="center"><i>New projects will find their way here.</i></p>
 <!-- PROJECTS:END -->
 
-### Beyond the code
+---
 
-A few things that shape how I see the world:
+<table>
+<tr>
+<td width="55%" valign="top">
 
-- 🌍 Growing up in Morocco and studying in China has made me curious about cultures, languages, and different ways of thinking.
-- 🗣️ I speak English, Chinese, French and Arabic. 
-- 📚 I enjoy exploring the ideas and stories behind technology, not only the technology itself.
-- ✨ I believe good work comes from curiosity, consistency, and being willing to start before knowing everything.
+### 06 &nbsp; / &nbsp; BEYOND TECHNOLOGY
+
+Technology is only one part of what makes me curious.
+
+Growing up in Morocco and studying in China have given me opportunities to encounter different cultures, languages, and perspectives.
+
+I enjoy exploring the stories and ideas behind things, whether they belong to science, history, culture, or everyday life.
+
+I believe curiosity should extend beyond the boundaries of our own disciplines.
+
+</td>
+<td width="45%" valign="top">
+
+### LANGUAGES
+
+`01` &nbsp; Arabic
+
+`02` &nbsp; French
+
+`03` &nbsp; English
+
+`04` &nbsp; Chinese
+
+<br>
+
+<sub>Different languages, different ways of seeing the world.</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-<sub>thanks for stopping by ♡</sub>
+<sub>OPEN TO LEARNING · BUILDING · COLLABORATING</sub>
 
-<br/>
+<br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FFF4F5&height=45&section=footer" width="100%" alt="" />
+**LET'S CONNECT**
+
+<a href="https://github.com/motaohayam">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="mailto:hayam.moutaoukil@qq.com">Email</a>
+
+<br><br>
+
+<sub>SHANGHAI, CHINA &nbsp; / &nbsp; 2026</sub>
+
+<br><br>
+
+*thank you for stopping by ♡*
 
 </div>
