@@ -1,84 +1,82 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=FBE8EC&height=190&section=header&text=Hayam%20Moutaoukil&fontSize=48&fontColor=8E4058&fontAlignY=43&desc=୨୧%20A%20CURIOUS%20MIND%20IN%20A%20WORLD%20OF%20IDEAS%20୨୧&descSize=13&descColor=B8798D&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F8DCE5&height=200&section=header&text=Hayam%20Moutaoukil&fontSize=50&fontColor=813D56&fontAlignY=42&desc=୨୧%20CURIOUS%20MIND%20%E2%80%A2%20AI%20RESEARCHER%20IN%20THE%20MAKING%20୨୧&descSize=13&descColor=AD687F&descAlignY=72" width="100%" alt="Hayam Moutaoukil" />
 
 <br>
 
-*collecting ideas, chasing questions & making things along the way.*
+<img src="https://img.shields.io/badge/a%20little%20curiosity-FFF0C9?style=flat-square&labelColor=FFF0C9&color=FFF0C9" />
+<img src="https://img.shields.io/badge/a%20lot%20of%20ideas-F0DDF5?style=flat-square&labelColor=F0DDF5&color=F0DDF5" />
+<img src="https://img.shields.io/badge/always%20learning-DDECE1?style=flat-square&labelColor=DDECE1&color=DDECE1" />
 
-♡ &nbsp; `MOROCCO` &nbsp; · &nbsp; `SHANGHAI, CHINA` &nbsp; ♡
+<br><br>
+
+*an ever-growing collection of things I learn, create, question & love.*
 
 <a href="https://github.com/motaohayam">GitHub</a>
-&nbsp;୨୧&nbsp;
+&nbsp; ✿ &nbsp;
 <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a>
-&nbsp;୨୧&nbsp;
+&nbsp; ✿ &nbsp;
 <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
 
-</div>
+<br><br>
 
-<br>
+<sub>BASED IN SHANGHAI, CHINA &nbsp; · &nbsp; ROOTED IN MOROCCO</sub>
 
-<div align="center">
-<sub>✿ &nbsp; A LITTLE SPACE FOR BIG CURIOSITIES &nbsp; ✿</sub>
 </div>
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=EBC4D3&height=55&text=01%20%20%E2%80%94%20%20THE%20GIRL%20BEHIND%20THE%20SCREEN&fontSize=17&fontColor=74384F" width="100%" alt="01 — The girl behind the screen" />
+
 <table>
 <tr>
-<td width="64%" valign="top">
+<td width="65%" valign="top">
 
-### ୨୧ &nbsp; A LITTLE ABOUT ME
+### Hello, I'm Hayam! ♡
 
-Hi, I'm **Hayam Moutaoukil**!
+A Master's student in **Computer Science and Artificial Intelligence at Fudan University**, currently living in Shanghai, China.
 
-I'm a Master's student in **Computer Science and Artificial Intelligence at Fudan University**, currently living and studying in Shanghai, China. Originally from Morocco, I'm someone who loves discovering new perspectives, learning unfamiliar things, and connecting ideas across different fields.
+Originally from Morocco, I'm fascinated by the ways technology, creativity, and different perspectives can come together.
 
-I'm particularly fascinated by how intelligent systems learn, interpret information, and interact with the world.
+I love discovering unfamiliar subjects, connecting ideas, and understanding not only how things work, but also why they work.
 
-I enjoy the process of figuring things out just as much as the final result. There is always something new to discover, and I intend to keep discovering it.
+My journey is a mixture of research, experiments, endless learning, and a little bit of curiosity about everything.
 
 </td>
-<td width="36%" valign="top" align="center">
+<td width="35%" align="center" valign="middle">
 
-<br>
-
-✿ &nbsp; **CURRENT CHAPTER** &nbsp; ✿
+<img src="https://img.shields.io/badge/PLACE-Shanghai%20%E2%9C%BF-ECC9D6?style=flat-square&labelColor=F7E7EC&color=ECC9D6" />
 
 <br><br>
 
-**01.** Learning
-
-**02.** Experimenting
-
-**03.** Researching
-
-**04.** Creating
+<img src="https://img.shields.io/badge/UNIVERSITY-Fudan%20University-DCC8E9?style=flat-square&labelColor=F0E8F5&color=DCC8E9" />
 
 <br><br>
 
-<sub>Fudan University</sub>
+<img src="https://img.shields.io/badge/ORIGIN-Morocco-E9D9A9?style=flat-square&labelColor=F8F0D9&color=E9D9A9" />
 
-<sub>Shanghai · China</sub>
+<br><br>
 
-<br>
-
-♡ 
+<sub>currently writing a new chapter...</sub>
 
 </td>
 </tr>
 </table>
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F9E8ED&height=45&text=%E2%9C%BF%20%20A%20MIND%20FULL%20OF%20QUESTIONS%20%20%E2%9C%BF&fontSize=14&fontColor=A65370" width="100%" alt="A mind full of questions" />
+
+</div>
+
 ---
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D9C8EA&height=55&text=02%20%20%E2%80%94%20%20MY%20LITTLE%20RESEARCH%20UNIVERSE&fontSize=17&fontColor=624779" width="100%" alt="02 — My research universe" />
 
 <div align="center">
 
-<sub>01 — THINGS THAT SPARK MY CURIOSITY</sub>
-
-### My little research universe
-
-*Different questions, connected by one thing: curiosity.*
+*Things that make me curious, questions I want to answer, and ideas I want to explore.*
 
 </div>
 
@@ -86,52 +84,62 @@ I enjoy the process of figuring things out just as much as the final result. The
 <tr>
 <td width="50%" valign="top">
 
-**♡ Machine Learning**
+<img src="https://img.shields.io/badge/01-MACHINE%20LEARNING-E9D9A9?style=flat-square&labelColor=F7EED5&color=E9D9A9" />
 
 Understanding patterns, algorithms, and how machines learn from data.
 
-**♡ Deep Learning**
+<br>
+
+<img src="https://img.shields.io/badge/02-DEEP%20LEARNING-EBC4D3?style=flat-square&labelColor=F8E6ED&color=EBC4D3" />
 
 Neural networks, architectures, representation learning, and experimentation.
 
-**♡ Multimodal AI**
+<br>
 
-Exploring how different modalities can work together to create richer intelligent systems.
+<img src="https://img.shields.io/badge/03-MULTIMODAL%20AI-D9C8EA?style=flat-square&labelColor=F0E9F6&color=D9C8EA" />
+
+Exploring connections between different modalities and intelligent systems.
 
 </td>
 <td width="50%" valign="top">
 
-**♡ Computer Vision**
+<img src="https://img.shields.io/badge/04-COMPUTER%20VISION-C5DFD0?style=flat-square&labelColor=E6F1EA&color=C5DFD0" />
 
-Teaching machines to interpret visual information and understand the world around them.
+Visual understanding, image analysis, and the interpretation of the world around us.
 
-**♡ AI Research**
+<br>
 
-Reproducing experiments, evaluating approaches, and exploring new possibilities.
+<img src="https://img.shields.io/badge/05-AI%20RESEARCH-F2C9A8?style=flat-square&labelColor=FBEDDF&color=F2C9A8" />
 
-**♡ Human Pose Estimation**
+Reproducing experiments, evaluating methods, and exploring applications.
 
-My current research exploration, particularly the potential of LLMs and VLMs in pose estimation.
+<br>
+
+<img src="https://img.shields.io/badge/06-HUMAN%20POSE%20ESTIMATION-C7DCEB?style=flat-square&labelColor=E8F1F7&color=C7DCEB" />
+
+My current research exploration, especially the potential of LLMs and VLMs.
 
 </td>
 </tr>
 </table>
 
 <blockquote>
-<sub>♡ CURRENT RESEARCH NOTE</sub>
+<img src="https://img.shields.io/badge/CURRENTLY%20EXPLORING-BA5572?style=flat-square&labelColor=BA5572&color=BA5572" />
 
-I'm currently exploring Human Pose Estimation and investigating how Large Language Models and Vision-Language Models can contribute to computer vision, visual understanding, and structured human movement.
+**Human Pose Estimation × Language Models**
+
+I'm investigating how Large Language Models and Vision-Language Models can contribute to pose estimation, computer vision, and the understanding of structured human movement.
 </blockquote>
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F2D5A9&height=55&text=03%20%20%E2%80%94%20%20MY%20CREATIVE%20TOOLBOX&fontSize=17&fontColor=79552D" width="100%" alt="03 — My creative toolbox" />
+
 <div align="center">
 
-<sub>02 — MY DIGITAL TOOLBOX</sub>
+*The tools I use to turn ideas into experiments.*
 
-### Things I work with
-
-*An ever-growing collection of tools for turning ideas into experiments.*
+<br>
 
 </div>
 
@@ -139,58 +147,59 @@ I'm currently exploring Human Pose Estimation and investigating how Large Langua
 <tr>
 <td width="50%" valign="top">
 
-**01. Artificial Intelligence**
+### ♡ Intelligence & learning
 
-`Python` &nbsp; `PyTorch`
-
-`scikit-learn`
-
-`TensorFlow` &nbsp; `OpenCV`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
 
 </td>
 <td width="50%" valign="top">
 
-**02. Data & Experimentation**
+### ♡ Data & experimentation
 
-`NumPy` &nbsp; `Pandas`
-
-`Matplotlib`
-
-`Jupyter Notebook` &nbsp; `Kaggle`
+<img src="https://img.shields.io/badge/NumPy-4D77CF?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-7952B3?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-477A9E?style=flat-square&logo=plotly&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**03. Development**
+### ♡ Development
 
-`Git` &nbsp; `GitHub`
-
-`Linux` &nbsp; `SQL`
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 
 </td>
 <td width="50%" valign="top">
 
-**04. Documentation**
+### ♡ Writing & documentation
 
-`LaTeX`
+<img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
+
+<br>
+
+<sub>Research notes, reports, and documentation.</sub>
 
 </td>
 </tr>
 </table>
-
-<sub>♡ Currently strengthening my foundations through research, hands-on experiments, and continuous learning.</sub>
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=EBC4D3&height=55&text=04%20%20%E2%80%94%20%20THINGS%20I%27VE%20BROUGHT%20TO%20LIFE&fontSize=16&fontColor=74384F" width="100%" alt="04 — Things I've brought to life" />
+
 <div align="center">
 
-<sub>03 — LITTLE THINGS I'VE BEEN BUILDING</sub>
-
-### Selected projects
-
-*Some experiments, collaborations, and ideas brought to life.*
+*Every project is another opportunity to learn something new.*
 
 </div>
 
@@ -198,63 +207,89 @@ I'm currently exploring Human Pose Estimation and investigating how Large Langua
 <tr>
 <td width="100%" valign="top">
 
-<sub>01 / COMPUTER VISION · DEEP LEARNING</sub>
+<div align="center">
 
-### 🌷 Flower Recognition
+<img src="https://img.shields.io/badge/PROJECT%2001-COMPUTER%20VISION-BA5572?style=flat-square&labelColor=BA5572&color=BA5572" />
 
-*A little exploration of the world of flowers through computer vision.*
+# 🌷 Flower Recognition
 
-A deep learning project using the **Oxford 102 Flowers dataset**, exploring CNN fine-tuning, hyperparameter tuning, ablation studies, and attention mechanisms.
+*Finding patterns and beauty in 102 flower categories.*
 
-**Experiments**
+</div>
+
+A computer vision project using the **Oxford 102 Flowers dataset**, exploring CNN fine-tuning, hyperparameter tuning, ablation studies, and attention mechanisms.
+
+**A little laboratory of experiments**
 
 - ResNet-34 fine-tuning.
 - Squeeze-and-Excitation (SE) Attention.
-- Hyperparameter tuning and ablation studies.
+- Hyperparameter tuning.
+- Ablation studies.
+
+<br>
 
 <table>
 <tr>
-<td align="center" width="50%">
-<sub>RESNET-34</sub>
-<br>
-<strong>92.08%</strong>
-<br>
-<sub>Test accuracy</sub>
+<td width="50%" align="center">
+
+<img src="https://img.shields.io/badge/RESNET--34-EDD2DF?style=flat-square&labelColor=EDD2DF&color=EDD2DF" />
+
+# 92.08%
+
+<sub>TEST ACCURACY</sub>
+
 </td>
-<td align="center" width="50%">
-<sub>SE ATTENTION</sub>
-<br>
-<strong>94.80%</strong>
-<br>
-<sub>Validation accuracy</sub>
+<td width="50%" align="center">
+
+<img src="https://img.shields.io/badge/SE%20ATTENTION-DCCDEA?style=flat-square&labelColor=DCCDEA&color=DCCDEA" />
+
+# 94.80%
+
+<sub>VALIDATION ACCURACY</sub>
+
 </td>
 </tr>
 </table>
 
-<a href="https://github.com/motaohayam/flower-recognition">♡ Explore the repository ↗</a>
+<div align="center">
+
+<a href="https://github.com/motaohayam/flower-recognition">✿ Explore Flower Recognition ↗</a>
+
+</div>
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="100%" valign="top">
 
-<sub>02 / FINANCIAL AI · BENCHMARK EVALUATION</sub>
+<div align="center">
 
-### FinER
+<img src="https://img.shields.io/badge/PROJECT%2002-FINANCIAL%20AI-829C82?style=flat-square&labelColor=829C82&color=829C82" />
 
-*A collaborative project exploring financial intelligence.*
+# FinER
+
+*Exploring the interpretation of financial information.*
+
+</div>
 
 A Fudan FinTech course group project.
 
-My contribution focused on the design and refinement of **Benchmark 1 — FinChartRead**, particularly:
+My contribution focused on the **design and refinement of Benchmark 1 — FinChartRead**, with particular attention to:
 
 - Financial chart interpretation.
 - Evidence alignment.
 - Calculation.
 
-A chance to explore how financial information can be interpreted and evaluated through structured benchmarks.
+I contributed to the benchmark's development as part of the group project, exploring how financial information can be interpreted and evaluated systematically.
 
-<a href="https://github.com/motaohayam/FinER">♡ Explore the repository ↗</a>
+<div align="center">
+
+<a href="https://github.com/motaohayam/FinER">♡ Explore FinER ↗</a>
+
+</div>
 
 </td>
 </tr>
@@ -262,13 +297,11 @@ A chance to explore how financial information can be interpreted and evaluated t
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=C8DCEB&height=55&text=05%20%20%E2%80%94%20%20THE%20EVER-GROWING%20COLLECTION&fontSize=16&fontColor=45647D" width="100%" alt="05 — The ever-growing collection" />
+
 <div align="center">
 
-<sub>04 — THE EVER-GROWING COLLECTION</sub>
-
-### Recent explorations
-
-*New things, little experiments, and projects along the way.*
+*Little experiments, new ideas, and things I'm working on.*
 
 </div>
 
@@ -279,36 +312,38 @@ A chance to explore how financial information can be interpreted and evaluated t
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=C5DFD0&height=55&text=06%20%20%E2%80%94%20%20A%20LITTLE%20MORE%20ABOUT%20ME&fontSize=17&fontColor=456B55" width="100%" alt="06 — A little more about me" />
+
 <table>
 <tr>
-<td width="57%" valign="top">
+<td width="60%" valign="top">
 
-### 05 &nbsp; ♡ BEYOND THE SCREEN
+### Beyond the screen ♡
 
 I think some of the most interesting things happen outside our usual fields of study.
 
 Growing up in Morocco and studying in China has made me appreciate different cultures, languages, and perspectives.
 
-I love exploring history, stories, ideas, and the little details that make different cultures unique.
+I love exploring history, stories, and the ideas behind technology. I'm also someone who enjoys discovering unfamiliar subjects simply because they spark my curiosity.
 
-I believe curiosity should never be limited to one discipline.
+I believe that learning should never stop at the boundaries of one discipline.
 
 </td>
-<td width="43%" valign="top">
+<td width="40%" valign="top">
 
-### A FEW LANGUAGES
+### The languages I speak
 
-♡ Arabic
+<img src="https://img.shields.io/badge/01-Arabic-EBC4D3?style=flat-square&labelColor=F8E6ED&color=EBC4D3" />
 
-♡ French
+<img src="https://img.shields.io/badge/02-French-D9C8EA?style=flat-square&labelColor=F0E9F6&color=D9C8EA" />
 
-♡ English
+<img src="https://img.shields.io/badge/03-English-C7DCEB?style=flat-square&labelColor=E8F1F7&color=C7DCEB" />
 
-♡ Chinese
+<img src="https://img.shields.io/badge/04-Chinese-C5DFD0?style=flat-square&labelColor=E6F1EA&color=C5DFD0" />
 
 <br>
 
-<sub>Four languages, countless ways to express an idea.</sub>
+<sub>Different languages, different worlds.</sub>
 
 </td>
 </tr>
@@ -318,19 +353,15 @@ I believe curiosity should never be limited to one discipline.
 
 <div align="center">
 
-<sub>05 — FIND ME AROUND THE INTERNET</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F4DCE5&height=105&text=LET%27S%20STAY%20CONNECTED&fontSize=25&fontColor=914B65&desc=there%27s%20always%20room%20for%20another%20idea&descSize=12&descColor=B8798D&descAlignY=75" width="100%" alt="Let's stay connected" />
 
-### Let's connect ♡
+<br>
 
 <a href="https://github.com/motaohayam">GitHub</a>
-&nbsp;୨୧&nbsp;
+&nbsp; ✿ &nbsp;
 <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a>
-&nbsp;୨୧&nbsp;
+&nbsp; ✿ &nbsp;
 <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
-
-<br><br>
-
-<sub>made with curiosity, a little coffee, and lots of questions.</sub>
 
 <br><br>
 
