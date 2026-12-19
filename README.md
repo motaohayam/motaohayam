@@ -36,7 +36,7 @@ I'm particularly fascinated by intelligent systems and how machines learn, inter
 
 <img src="https://img.shields.io/badge/MACHINE%20LEARNING-9C405D?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; <img src="https://img.shields.io/badge/DEEP%20LEARNING-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; <img src="https://img.shields.io/badge/MULTIMODAL%20AI-C77D94?style=flat-square&labelColor=BB647F&color=BB647F" /> &nbsp; <img src="https://img.shields.io/badge/COMPUTER%20VISION-BB647F?style=flat-square&labelColor=BB647F&color=BB647F"/>
 
-**♡ Current research exploration — Human Pose Estimation**
+**♡ Current research exploration: Human Pose Estimation**
 
 I'm investigating how Large Language Models and Vision-Language Models can contribute to pose estimation, computer vision, visual understanding, and structured human movement.
 
