@@ -81,14 +81,14 @@ A Fudan FinTech course group project. I contributed to the design and refinement
 </tr>
 </table>
 
-### recent explorations
+### Recent explorations
 
 <!-- PROJECTS:START -->
 <!-- This section is maintained automatically by GitHub Actions. -->
 <p align="center"><i>New projects will find their way here.</i></p>
 <!-- PROJECTS:END -->
 
-### beyond the code
+### Beyond the code
 
 A few things that shape how I see the world:
 
