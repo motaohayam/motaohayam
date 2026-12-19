@@ -4,7 +4,6 @@
 
 *little discoveries, big dreams & everything in between.*
 
-
 <a href="https://github.com/motaohayam">GitHub</a> &nbsp; ♡ &nbsp; <a href="https://www.linkedin.com/in/hayam-moutaoukil/">LinkedIn</a> &nbsp; ♡ &nbsp; <a href="mailto:hayam.moutaoukil@qq.com">Email</a>
 
 <sub>SHANGHAI, CHINA &nbsp; · &nbsp; ORIGINALLY FROM MOROCCO</sub>
@@ -24,8 +23,8 @@ I'm particularly fascinated by intelligent systems and how machines learn, inter
 <div align="center">
 
 <img src="https://img.shields.io/badge/✿ Learning a little, dreaming a lot, and figuring things out along the way.-BB647F?style=flat-square&labelColor=BB647F&color=BB647F" />
-</div>
 
+</div>
 
 ---
 
@@ -83,11 +82,9 @@ A computer vision project exploring CNN fine-tuning on the Oxford 102 Flowers da
 
 <a href="https://github.com/motaohayam/flower-recognition">✿ Explore the repository ↗</a>
 
-<br>
-<br>
+<br><br>
 <div align="center">✿ ───────────── ♡ ───────────── ✿</div>
-<br>
-<br>
+<br><br>
 
 **02 — FinER**
 
@@ -103,15 +100,13 @@ A chance to explore how financial information can be interpreted and evaluated t
 
 <a href="https://github.com/motaohayam/FinER">♡ Explore the repository ↗</a>
 
----
+<br>
 
-<sub>୨୧ 05 / THE COLLECTION IS STILL GROWING</sub>
+<div align="center">✿ ───────────── ♡ ───────────── ✿</div>
 
-### Recent explorations
+**03 — More from my GitHub**
 
-*Little experiments, new ideas, and projects finding their way here.*
-
-<div align="center">✿ &nbsp; ♡ &nbsp; ✿</div>
+<sub>OTHER PUBLIC REPOSITORIES &nbsp; · &nbsp; AUTOMATICALLY UPDATED</sub>
 
 <!-- PROJECTS:START -->
 <!-- This section is maintained automatically by GitHub Actions. -->
@@ -120,7 +115,7 @@ A chance to explore how financial information can be interpreted and evaluated t
 
 ---
 
-<sub>୨୧ 06 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
+<sub>୨୧ 05 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
 
 ### Beyond the code ♡
 
