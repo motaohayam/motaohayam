@@ -66,56 +66,11 @@ I'm investigating how Large Language Models and Vision-Language Models can contr
 
 ---
 
-<sub>୨୧ 04 / THINGS I'VE BEEN WORKING ON</sub>
-
-### My little project garden 🌷
-
-*Ideas planted, experiments growing, lessons collected.*
-
-**01 — Flower Recognition**
-
-<sub>COMPUTER VISION &nbsp; · &nbsp; DEEP LEARNING &nbsp; · &nbsp; OXFORD 102 FLOWERS</sub>
-
-A computer vision project exploring CNN fine-tuning on the Oxford 102 Flowers dataset, with hyperparameter tuning, ablation studies, and attention mechanisms.
-
-**Experiments:** ResNet-34 · Squeeze-and-Excitation (SE) Attention
-
-<a href="https://github.com/motaohayam/flower-recognition">✿ Explore the repository ↗</a>
 
 <br><br>
-<div align="center">✿ ───────────── ♡ ───────────── ✿</div>
-<br><br>
 
-**02 — FinER**
 
-<sub>FINANCIAL AI &nbsp; · &nbsp; BENCHMARK DESIGN &nbsp; · &nbsp; FINTECH</sub>
-
-A collaborative Fudan FinTech course project. I contributed to the design and refinement of **Benchmark 1 — FinChartRead**, focusing on:
-
-- Financial chart interpretation
-- Evidence alignment
-- Calculation
-
-A chance to explore how financial information can be interpreted and evaluated through structured benchmarks.
-
-<a href="https://github.com/motaohayam/FinER">♡ Explore the repository ↗</a>
-
-<br>
-
-<div align="center">✿ ───────────── ♡ ───────────── ✿</div>
-
-**03 — More from my GitHub**
-
-<sub>OTHER PUBLIC REPOSITORIES &nbsp; · &nbsp; AUTOMATICALLY UPDATED</sub>
-
-<!-- PROJECTS:START -->
-<!-- This section is maintained automatically by GitHub Actions. -->
-<p align="center"><i>New projects will find their way here. ♡</i></p>
-<!-- PROJECTS:END -->
-
----
-
-<sub>୨୧ 05 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
+<sub>୨୧ 04 / THE LITTLE THINGS THAT MAKE ME, ME</sub>
 
 ### Beyond the code ♡
 
