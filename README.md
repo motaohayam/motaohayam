@@ -16,7 +16,7 @@
 
 ### Hello, I'm Hayam! ♡
 
-I'm a Master's student in **Computer Science and Artificial Intelligence at Fudan University**, currently studying in Shanghai, China. Originally from Morocco, I love discovering unfamiliar things, connecting ideas, and exploring the stories behind technology.
+I'm a Master's student in **Artificial Intelligence at Fudan University**, currently studying in Shanghai, China. Originally from Morocco, I love discovering unfamiliar things, connecting ideas, and exploring the stories behind technology.
 
 I'm particularly fascinated by intelligent systems and how machines learn, interpret information, and understand the world. I believe curiosity is one of the best reasons to start something, even when you don't know where it will take you.
 
